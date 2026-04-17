@@ -40,7 +40,7 @@ A specialized utility for splitting large documents into token-optimized chunks 
 1. Run the application:
 
    ```bash
-   python main.py
+   python token_splitter.py
    ```
 
 2. Enter the input file path and the target output directory.
